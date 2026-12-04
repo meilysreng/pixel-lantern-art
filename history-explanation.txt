@@ -1,0 +1,1 @@
+My first commit added the original fox character sketch to the source folder. It created the starting version of my artwork, which I could later edit on a separate branch.
